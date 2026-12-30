@@ -3,7 +3,7 @@
 Python programming exercises organized by concept.
 
 ## Python Fundamentals
-- variables-data-types/
+- variables_and_data_types/
 - conditionals/
 - loops/
 - strings/
@@ -25,7 +25,6 @@ Python programming exercises organized by concept.
 - file_io/
 
 ## Applications and Practice
-- games/
 - testing/
 
 ## Running Exercises
@@ -33,7 +32,7 @@ Python programming exercises organized by concept.
 From the repository root:
 
 ```bash
-python3 mini-problems/strings/01_string_creation.py
+python3 mini-problems/strings/string_creation.py
 ```
 
-Exercises are organized by topic and numbered where applicable.
+Exercises are organized by topic. Each folder's README lists them in suggested order.

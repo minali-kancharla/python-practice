@@ -1,15 +1,26 @@
-expenses = {}
+def expense_analyzer(categories, expenses):
+    
+    spending = {}
+    for category, expense in zip(categories, expenses):
+        spending[category] = expense
 
-ask for category:
+    total = 0        
+    for category, expense in spending.items():
+        total += float(expense)
 
-ask for money spent on category:
+    if total == 0:
+        return "No spending to analyze."
 
-append values in a dictionary
+    print(f"Total spending: ${total:.2f}")
+    print("Spending by category:")
 
-sort vlaues based on category
+    for category, expense in spending.items():
+        print(f"{category}: ${float(expense):.2f} ({(float(expense)/total)*100:.2f}%)")
 
-for category, money in expesne.items():
-    spending by category = sum(money spent in that category)/sum(total money spent)
+    largest_category = max(spending, key=spending.get)
+    return f"Largest expense: {largest_category} (${spending[largest_category]:.2f})"
 
-largest expense:
-greatest = max(money_spent)
+categories = ["Food", "Transport", "Entertainment", "Utilities"]
+expenses = [250.75, 120.50, 300.00, 150.25]
+
+print(expense_analyzer(categories, expenses))

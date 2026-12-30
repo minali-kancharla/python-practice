@@ -4,6 +4,7 @@
 - mario.py
 - multiplication_tables.py
 - sum.py
+- transaction_summary.py
 
 ## Concepts
 - for and while loops
